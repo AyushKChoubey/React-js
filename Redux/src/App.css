@@ -1,0 +1,66 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px;
+}
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  text-align: left;
+}
+
+.count {
+  font-size: 28px;
+  margin: 16px 0;
+  color: var(--text-h);
+}
+
+.button-row,
+.amount-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.amount-row {
+  margin-top: 12px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent-border);
+}
+
+input {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  width: 140px;
+}
+
+.summary ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+@media (max-width: 700px) {
+  .app {
+    padding: 16px;
+  }
+}
